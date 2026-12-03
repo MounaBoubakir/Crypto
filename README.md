@@ -8,3 +8,4 @@ Drive chiffré : cryptographie appliquée
 
 
 - HEDIBEL Amira Project contributor
+- Amokrane Lina Anais contributor
